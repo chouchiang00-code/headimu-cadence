@@ -1,0 +1,110 @@
+{
+  "purpose": "Participant-frame and resampling checksums. Contains no individual records.",
+  "generator": {
+    "algorithm": "PCG64",
+    "seed": 20261221,
+    "reps": 10000,
+    "ordered_unit": "ascending participant_sha256 strings",
+    "representation": "little endian uint32, 0-based, C order",
+    "scopes": {
+      "overall_test": 0,
+      "cohort_ACL": 1,
+      "cohort_CIPN": 2,
+      "cohort_CVA": 3,
+      "cohort_HOA": 4,
+      "cohort_HS": 5,
+      "cohort_KOA": 6,
+      "cohort_PD": 7,
+      "cohort_RIL": 8
+    },
+    "scope_seed": "SeedSequence([seed,scope])",
+    "vga": "resample all people, subgroup after draw",
+    "joint": "same draw across methods, sites, visits, target windows, references and sampling rates for same population",
+    "zero_denominator": "record unavailable, count invalid draws",
+    "quantile": "linear, 0.025 and 0.975, non-simultaneous",
+    "names": "never pool development or external dataset into test"
+  },
+  "rows": [
+    {
+      "scope": "overall_test",
+      "n": 183,
+      "targets": 1860,
+      "B": 10000,
+      "stream": 0,
+      "frame_sha256": "27b59117e0698e5d21b55d533c7d12b53686e50035116ff4d96ca7a87e6c3799",
+      "draws_sha256": "d9e6cd54fb9f2d4f89eafe3f9c57b8f0730d307ffe61c3b9df86dcecd4597a7b"
+    },
+    {
+      "scope": "cohort_ACL",
+      "n": 8,
+      "targets": 80,
+      "B": 10000,
+      "stream": 1,
+      "frame_sha256": "9be7200a7f646feae35549f02836f0125a6f5bdbd6804a0cd2183500ad89aa4b",
+      "draws_sha256": "e44e6bc1d5a404d0e895a5b15b7e1408ef53d9eaed53fdc58a10e49a6b469870"
+    },
+    {
+      "scope": "cohort_CIPN",
+      "n": 14,
+      "targets": 146,
+      "B": 10000,
+      "stream": 2,
+      "frame_sha256": "39d898cfa38fa4f94ff5b1bb843aa603bf1d3ff3283c7db17722bad1506644b1",
+      "draws_sha256": "357a061409418b3bea4dc61d6fab9e121b2d1c446c831a9b9b2b8d1d9611cc78"
+    },
+    {
+      "scope": "cohort_CVA",
+      "n": 34,
+      "targets": 162,
+      "B": 10000,
+      "stream": 3,
+      "frame_sha256": "23fb685763b18980e927073b1d265ed1c94328cf1c85ef217cdf70b9f7db7ff1",
+      "draws_sha256": "2af3649f1eca0ae604fc3ab9fcffe075f4823c09b88511c0d7125b4ae8a3e4c5"
+    },
+    {
+      "scope": "cohort_HOA",
+      "n": 11,
+      "targets": 110,
+      "B": 10000,
+      "stream": 4,
+      "frame_sha256": "a8dffffb89b0eb7167d6f6f6b6ddb65a8e75f00e3bba1b45caba50e408c2b35d",
+      "draws_sha256": "3f96ceca1cfed5d6b52bc8e35ecab035977b132cbcb82b49ecfd37a6fce2b42c"
+    },
+    {
+      "scope": "cohort_HS",
+      "n": 51,
+      "targets": 528,
+      "B": 10000,
+      "stream": 5,
+      "frame_sha256": "6e05a40164fa2c6106cbaf266169b67dc6e3614d5f843e789d5cab505ff2f08d",
+      "draws_sha256": "5b5dbab7addbfa18dc5c16cb426635f36847581383aef1b26adc89f61ef287fa"
+    },
+    {
+      "scope": "cohort_KOA",
+      "n": 13,
+      "targets": 116,
+      "B": 10000,
+      "stream": 6,
+      "frame_sha256": "2e92a92cc9cd3ea29fad3fdd01a6b368f983bf3352dbc410833b62cecbc5b4f6",
+      "draws_sha256": "a1a6e36a4cef69ab74e8198d46fd7f14c0040b54c96c93dc59d4a9d68b3bb563"
+    },
+    {
+      "scope": "cohort_PD",
+      "n": 16,
+      "targets": 230,
+      "B": 10000,
+      "stream": 7,
+      "frame_sha256": "83c8b9f2c802843da9af208970c2a64303284ae45ed4a7b9a17c76580c652bab",
+      "draws_sha256": "aff87773cb61be0f86b1b11c2be5ed33f2a534d2ddf3761eabe5dd35aeb32e20"
+    },
+    {
+      "scope": "cohort_RIL",
+      "n": 36,
+      "targets": 488,
+      "B": 10000,
+      "stream": 8,
+      "frame_sha256": "49fdf494f4cea8b5cc3489fa626cc9c1589aebc8575a7f362662f0bf30af8c08",
+      "draws_sha256": "dda70ef780b766550e37c46a36d8f586400499d2cb28097e89b2dabb622223d6"
+    }
+  ]
+}

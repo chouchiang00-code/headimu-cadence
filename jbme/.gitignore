@@ -1,0 +1,21 @@
+# Local environments, user downloads, and per-run outputs
+.venv*/
+data/
+private/
+run/
+work/
+events/
+plot_inputs/
+tables/
+figures/
+*.log
+*.part
+*.npz
+*.zip
+*.pdf
+*.docx
+*.png
+*.svg
+*.aux
+*.xdv
+*.csv

@@ -1,5 +1,11 @@
 # Head-worn IMU cadence analysis
 
+## Clinical cadence validation and reference choice
+
+For **Effects of Reference Choice and Error Aggregation on Cadence Validation in Short Clinical Walks**, see the [reproduction instructions](jbme/README.md) and [table and figure index](jbme/OUTPUTS.md). The workflow starts from three public archives, rebuilds the participant split and calibration, and checks the reported estimates. The earlier analysis remains available at [588f583](https://github.com/chouchiang00-code/headimu-cadence/tree/588f58316b97a1b128cff15050a15a6ee47bac52).
+
+## Earlier forehead and lower back study
+
 Code for **“Cadence From a Single Forehead IMU in Clinical Cohorts: Comparison With the Lower Back”**, submitted to *IEEE Sensors Journal*.
 
 **Authors:** Qiang Qiu, Shiqi Chen, and Zhenkun Jin (corresponding author), School of Artificial Intelligence and Big Data, Wuhan University of Business.
